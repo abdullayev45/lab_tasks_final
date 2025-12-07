@@ -1,0 +1,5 @@
+Qarışıq ədədlərdən ibarət massiv verilmişdir. Bu massivdə müsbət ədədlərin içində ən kiçik olan ədədi tapan funksiya yaradın.input : {11,0,-3,2,4,-6,3,-2}   output : 2 --> bu taski yazmama sebebim dersde elemeyimdi. gec saat idi vaxt itirmek istemedim.
+
+Ve sonuncu tapsiriq : Bir ölçülü müxtəlif uzunluğu olan massivin elementlərini bir massivdə elə yerləşdirin ki, ikincinin bütün elementləri, birincinin k və (k+1)-ci elementləri arasında yerləşsin --> bu tapsiriqin mezmunun basa dussemde yaza bilmediyim tek task oldu. bu taski bu gune yox ama semestra kimi mutleq tapib yazaram.
+
+bunnan elave olaraq birinci task ile bagli feedback'inizi gozleyirem.
